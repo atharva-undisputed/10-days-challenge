@@ -20,4 +20,9 @@ let height=5;
 console.log("Area:"+ height*width);
 console.log("Perimeter:"+ 2*(width+height));
 
+// task 4
+
+let c=37;
+console.log("37°C="+(c*(9/5)+32)+"°F");
+
 
