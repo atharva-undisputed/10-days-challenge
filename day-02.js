@@ -124,4 +124,28 @@ else{
     console.log(n+" is odd");
 }
 
+// task 8
+
+
+console.log(5 == "5");
+// true
+console.log(5 === "5");
+// false
+console.log(0 == false);
+// true
+console.log(null == undefined);
+// true
+console.log(null === undefined);
+// false
+console.log(NaN === NaN);
+// false
+console.log(NaN==NaN);
+// false
+
+console.log(Boolean(0), Boolean(""), Boolean("hello"), Boolean([]), Boolean(null),
+Boolean(undefined), Boolean("0"));
+// f,f,t,t,f,f,t
+
+// null==undefined and nan==nan surprised
+
 
