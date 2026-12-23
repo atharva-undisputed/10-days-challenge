@@ -164,3 +164,15 @@ else{
 }
 
 
+// bonus b
+
+let ages=8;
+// let ages=30;
+// let ages=65;
+if(ages<=12||ages>=60){
+    console.log("50% discount");
+}
+else{
+console.log("no discount");
+}
+
