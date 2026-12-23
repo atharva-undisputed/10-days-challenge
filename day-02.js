@@ -23,3 +23,23 @@ else if(number<0){
 else{
     console.log("zero");
 }
+
+
+// task 3
+
+let marks=92;
+// let marks=82;
+// let marks=55;
+// let marks=30;
+if(marks>=90){
+    console.log("A");
+}
+else if(marks>=75){
+    console.log("B");
+}
+else if(marks>=50){
+    console.log("C");
+}
+else{
+    console.log("Fail");
+}
