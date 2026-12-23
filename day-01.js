@@ -35,6 +35,19 @@ console.log(typeof a);
 console.log(typeof null);
 // old js bug typeof null says object
 
+// task 6
+
+console.log("5" + 2);
+// 52 string concat
+console.log("5" - 2);
+// 3 converted to number
+console.log("5" * "2");
+// 10 convert to int
+console.log(Number("abc"));
+// NaN
+console.log(true + 1);
+// true1
+
 
 
 
