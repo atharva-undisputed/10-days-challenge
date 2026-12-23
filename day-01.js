@@ -48,6 +48,20 @@ console.log(Number("abc"));
 console.log(true + 1);
 // true1
 
+// task 7
+
+let x=10;
+let y=20;
+console.log("x:"+x);
+console.log("y:"+y);
+let temp=x;
+x=y;
+y=temp;
+console.log("x:"+x);
+console.log("y:"+y);
+
+
+
 
 
 
