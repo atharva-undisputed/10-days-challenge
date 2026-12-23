@@ -61,3 +61,19 @@ else if(year%4==0){
 else{
     console.log(year+"is not a leap yr");
 }
+
+
+// task 5
+
+let a=15;
+let b=42;
+let c=27;
+if(a>=b&&a>=c){
+    console.log("largest"+a);
+}
+else if(b>=a&&b>=c){
+    console.log("largest"+b);
+}
+else{
+    console.log("largest"+c);
+}
