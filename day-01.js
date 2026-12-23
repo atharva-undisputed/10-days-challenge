@@ -25,4 +25,16 @@ console.log("Perimeter:"+ 2*(width+height));
 let c=37;
 console.log("37°C="+(c*(9/5)+32)+"°F");
 
+// task 5
+
+let a;
+console.log(typeof "hello");
+console.log(typeof 946);
+console.log(typeof true);
+console.log(typeof a);
+console.log(typeof null);
+// old js bug typeof null says object
+
+
+
 
