@@ -61,6 +61,15 @@ console.log("x:"+x);
 console.log("y:"+y);
 
 
+// task 8
+
+let num=4567;
+console.log("Last digit:"+num%10);
+console.log("Without last digit:"+Math.floor(num/10));
+console.log("Remainder of 7 / 2:"+7%2);
+console.log("Remainder of 10 / 2:"+10%2);
+
+
 
 
 
