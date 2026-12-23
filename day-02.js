@@ -43,3 +43,21 @@ else if(marks>=50){
 else{
     console.log("Fail");
 }
+
+// task 4
+
+let year=2024;
+// let year=1900;
+// let year=2000;
+if(year%4==0&&year%100==0&&year%400==0){
+    console.log(year+"is a leap yr");
+}
+else if(year%4==0&&year%100==0){
+    console.log(year+"is not a leap yr");
+}
+else if(year%4==0){
+    console.log(year+"is a leap yr");
+}
+else{
+    console.log(year+"is not a leap yr");
+}
