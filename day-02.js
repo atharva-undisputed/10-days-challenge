@@ -149,3 +149,18 @@ Boolean(undefined), Boolean("0"));
 // null==undefined and nan==nan surprised
 
 
+
+// bonus a
+
+let enteredUser = "admin"; 
+let enteredPass = "1234";
+let inputenteredUser=prompt("enter user");
+let inputenteredPass=prompt("enter pass");
+if(inputenteredUser==enteredUser){
+    console.log("Welcome, admin!");
+}
+else{
+    console.log("Wrong username or password");
+}
+
+
