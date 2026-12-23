@@ -69,6 +69,11 @@ console.log("Without last digit:"+Math.floor(num/10));
 console.log("Remainder of 7 / 2:"+7%2);
 console.log("Remainder of 10 / 2:"+10%2);
 
+// bonus task
+
+let bill=1250;
+console.log((1250/4).toFixed(2))
+
 
 
 
