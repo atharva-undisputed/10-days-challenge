@@ -31,3 +31,10 @@ for(let q=1;q<=100;q++){
     sum+=q;
 }
 console.log(sum);
+
+
+// task 4
+
+for(let q=1;q<=10;q++){
+    console.log(7+" x "+ q+" =" +(7*q));
+}
