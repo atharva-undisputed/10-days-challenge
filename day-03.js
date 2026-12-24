@@ -105,3 +105,16 @@ for(let c=1;c<=10;c++){
     }
     console.log(c);
 }
+
+
+// bonus b
+
+
+let stri="javascript is fun";
+let counter=0;
+for(let t=0;t<stri.length;t++){
+    if(stri.charAt(t)=='a'||stri.charAt(t)=='e'||stri.charAt(t)=='i'||stri.charAt(t)=='o'||stri.charAt(t)=='u'){
+        counter++;
+    }
+}
+console.log("vowels: "+counter);
