@@ -10,3 +10,15 @@ while(k>0){
     console.log(k);
     k--;
 }
+
+
+// task 2
+
+for(let q=2;q<=20;q+=2){
+    console.log(q);
+}
+for(let q=1;q<=20;q++){
+    if(q%2==0){
+        console.log(q);
+    }
+}
