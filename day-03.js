@@ -92,3 +92,16 @@ for(let z=1;z<=5;z++){
 for(let z=0;z<arr.length;z++){
     console.log(arr[z]);
 }
+
+// task bonus a
+
+
+for(let c=1;c<=10;c++){
+    if(c==5){
+        continue;
+    }
+    if(c==9){
+        break;
+    }
+    console.log(c);
+}
