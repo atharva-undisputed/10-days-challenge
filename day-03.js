@@ -58,3 +58,21 @@ while(q>0){
     q=Math.floor(q/10);
 }
 console.log("sum of digits: "+s);
+
+
+// task 7
+
+for(let w=1;w<=15;w++){
+    if(w%3==0){
+        console.log("FIZZ");
+    }
+    if(w%5==0){
+        console.log("BUZZ");
+    }
+    if(w%3==0&&w%5==0){
+        console.log("FIZZBUZZ");
+    }
+    else{
+        console.log(w);
+    }
+}
