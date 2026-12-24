@@ -76,3 +76,19 @@ for(let w=1;w<=15;w++){
         console.log(w);
     }
 }
+
+
+// task 8
+
+let arr=[];
+for(let z=1;z<=5;z++){
+    let str="";
+    for(let j=1;j<=z;j++){
+        str=str+"*"+" ";
+    }
+    arr.push(str);
+}
+
+for(let z=0;z<arr.length;z++){
+    console.log(arr[z]);
+}
