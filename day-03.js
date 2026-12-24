@@ -22,3 +22,12 @@ for(let q=1;q<=20;q++){
         console.log(q);
     }
 }
+
+
+// task 3
+
+let sum=0;
+for(let q=1;q<=100;q++){
+    sum+=q;
+}
+console.log(sum);
