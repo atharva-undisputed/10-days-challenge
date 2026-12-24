@@ -47,3 +47,14 @@ for(let q=1;q<=5;q++){
     ans*=q;
 }
 console.log(ans);
+
+
+// task 6
+
+let q=4567;
+let s=0;
+while(q>0){
+    s+=q%10;
+    q=Math.floor(q/10);
+}
+console.log("sum of digits: "+s);
