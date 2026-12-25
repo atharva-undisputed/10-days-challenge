@@ -110,3 +110,20 @@ function sumOfDigits(num){
 console.log(factorial(5));
 console.log(factorial(0));
 console.log(sumOfDigits(4567));
+
+
+// task 9
+
+let x = 10;
+function showX() {
+let x = 20;
+console.log(x);
+}
+showX();
+console.log(x);
+if (true) {
+let y = 5;
+}
+console.log(typeof y);
+
+// scope of y is in if
