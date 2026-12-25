@@ -66,3 +66,26 @@ function area(width,height=width){
 }
 console.log(area(5));
 console.log(area(5, 3));
+
+
+// task 7
+
+function isLeapYear(year){
+    if(year%4==0&&year%100==0&&year%400==0){
+    return true;
+}
+else if(year%4==0&&year%100==0){
+    return false;
+}
+else if(year%4==0){
+    return true;
+}
+else{
+    return false;
+}
+}
+for(let i=2000;i<=2024;i+=4){
+    if(isLeapYear(i)){
+        console.log(i);
+    }
+}
