@@ -19,3 +19,17 @@ function multiply(a,b){
 // let b=3;
 console.log(add(5,3));
 console.log(multiply(4,6));
+
+
+// task 3
+
+function isEven(n){
+    if(n%2==0){
+        return true;
+    }
+    else{
+        return false;
+    }
+}
+console.log(isEven(10));
+console.log(isEven(7));
