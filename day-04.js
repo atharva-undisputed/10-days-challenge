@@ -57,3 +57,12 @@ function maxOfThree(a,b,c){
     }
 }
 console.log(maxOfThree(10, 45, 23));
+
+
+// task 6
+
+function area(width,height=width){
+    return width*height;
+}
+console.log(area(5));
+console.log(area(5, 3));
