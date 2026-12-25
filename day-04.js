@@ -33,3 +33,11 @@ function isEven(n){
 }
 console.log(isEven(10));
 console.log(isEven(7));
+
+
+// task 4
+
+const isEvenArrow=(n)=>n%2===0;
+const square=(n)=>n*n;
+console.log(isEvenArrow(8));
+console.log(square(9));
