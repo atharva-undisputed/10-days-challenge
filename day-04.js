@@ -127,3 +127,35 @@ let y = 5;
 console.log(typeof y);
 
 // scope of y is in if
+
+
+// bonus
+
+
+function calculator(a,operator,b){
+    switch(operator){
+        case '+':
+            return a+b;
+            break;
+        case '-':
+            return a-b;
+            break;
+        case '*':
+            return a*b;
+            break;
+        case '/':
+            if(b==0){
+                return "Cannot divide by zero";
+            }
+            return a/b;
+            break;    
+        default:
+            return "Unknown Operator";
+            break;                
+    }
+}
+console.log(calculator(10, "+", 5));
+console.log(calculator(10, "-", 5));
+console.log(calculator(10, "*", 5));
+console.log(calculator(10, "/", 0));
+console.log(calculator(10, "%", 3));
