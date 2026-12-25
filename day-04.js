@@ -89,3 +89,24 @@ for(let i=2000;i<=2024;i+=4){
         console.log(i);
     }
 }
+
+
+// task 8
+
+function factorial(num){
+    let ans=1;
+    for(let i=1;i<=num;i++){
+        ans*=i;
+    }
+    return ans;
+}
+function sumOfDigits(num){
+    let sum=0;
+    for(;num>0;num=Math.floor(num/10)){
+        sum+=num%10;
+    }
+    return sum;
+}
+console.log(factorial(5));
+console.log(factorial(0));
+console.log(sumOfDigits(4567));
