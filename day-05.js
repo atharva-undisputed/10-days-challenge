@@ -117,3 +117,17 @@ const numbers2 = [1, 2, 2, 3, 4, 4, 5];
   });
 
   console.log(unique)
+
+
+//   bonus b
+
+const marks1 = [35, 78, 40, 22, 91];
+
+  const finalMarks = marks1.filter(function(mark) {
+      return mark >= 40;
+    })
+    .map(function(mark) {
+      return mark + 5;
+    });
+
+  console.log(finalMarks);
