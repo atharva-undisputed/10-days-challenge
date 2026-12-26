@@ -57,3 +57,17 @@ console.log(x);
 let names=["aman", "riya", "kabir"];
 let upperNames = names.map(names => names.toUpperCase());
 console.log(upperNames);
+
+
+// task 5
+
+{
+  const nums = [10, 55, 80, 20, 65];
+  const greaterThan50 = nums.filter(num => num > 50);
+
+  const marks = [35, 78, 40, 22, 91];
+  const passed = marks.filter(mark => mark >= 40);
+
+  console.log(greaterThan50);
+  console.log(passed);
+}
