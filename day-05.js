@@ -78,3 +78,19 @@ console.log(upperNames);
 let cart = [199, 499, 299];
 let total=cart.reduce((sum,price)=>sum+price,0);
 console.log("Cart total: "+total);
+
+
+// task 7
+
+let number=[7, 9, 12, 15, 18];
+for(let i=0;i<number.length;i++){
+    if(number[i]%2==0){
+        console.log("first even: "+number[i]);
+        break;
+    }
+}
+let fruits = ["Apple", "Banana", "Mango"];
+console.log(fruits.includes("Mango"));
+console.log(fruits.includes("Kiwi"));
+console.log(fruits.indexOf("Banana"));
+console.log(fruits.indexOf("Kiwi"));
