@@ -94,3 +94,15 @@ console.log(fruits.includes("Mango"));
 console.log(fruits.includes("Kiwi"));
 console.log(fruits.indexOf("Banana"));
 console.log(fruits.indexOf("Kiwi"));
+
+
+// task 8
+
+let numbers1 = [40, 100, 1, 5, 25, 10];
+const wrongSort = [...numbers1].sort();
+const ascending = [...numbers1].sort((a, b) => a - b);
+const descending = [...numbers1].sort((a, b) => b - a);
+
+  console.log(wrongSort);
+  console.log(ascending);
+  console.log(descending);
