@@ -71,3 +71,10 @@ console.log(upperNames);
   console.log(greaterThan50);
   console.log(passed);
 }
+
+
+// task 6
+
+let cart = [199, 499, 299];
+let total=cart.reduce((sum,price)=>sum+price,0);
+console.log("Cart total: "+total);
