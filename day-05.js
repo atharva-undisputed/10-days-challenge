@@ -44,3 +44,16 @@ console.log("average: "+sum/marks.length);
   console.log("Max:",max);
   console.log("Min:",min);
 }
+
+
+// task 4
+
+let x=[1, 2, 3, 4, 5];
+for(let i=0;i<x.length;i++){
+    x[i]*=2;
+}
+console.log(x);
+
+let names=["aman", "riya", "kabir"];
+let upperNames = names.map(names => names.toUpperCase());
+console.log(upperNames);
