@@ -106,3 +106,14 @@ const descending = [...numbers1].sort((a, b) => b - a);
   console.log(wrongSort);
   console.log(ascending);
   console.log(descending);
+
+
+//   bonus a
+
+const numbers2 = [1, 2, 2, 3, 4, 4, 5];
+
+  const unique = numbers2.filter(function(item, index) {
+    return numbers2.indexOf(item) === index;
+  });
+
+  console.log(unique)
