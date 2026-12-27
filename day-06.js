@@ -32,3 +32,18 @@ console.log(student);
   console.log(`Total: ${total}`);
   console.log(`Average: ${average.toFixed(2)}`);
 }
+
+// task 3
+
+
+{
+  const person = {
+    name: "Riya",
+    age: 21,
+    introduce() {
+      return `Hi, I am ${person.name} and I am ${person.age} years old.`;
+    },
+  };
+
+  console.log(person.introduce());
+}
