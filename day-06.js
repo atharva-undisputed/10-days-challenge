@@ -126,3 +126,16 @@ console.log(student);
 
   console.log(capitalized);
 }
+
+// bonus
+
+{
+  const word = "banana";
+  const count = {};
+
+  for (const char of word) {
+    count[char] = (count[char] || 0) + 1;
+  }
+
+  console.log(count);
+}
