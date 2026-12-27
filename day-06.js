@@ -47,3 +47,23 @@ console.log(student);
 
   console.log(person.introduce());
 }
+
+
+// task 4
+
+
+{
+  const products = [
+    { name: "Pen", price: 10, inStock: true },
+    { name: "Book", price: 250, inStock: false },
+    { name: "Bag", price: 800, inStock: true },
+  ];
+  const inStockNames = products
+    .filter((product) => product.inStock)
+    .map((product) => product.name);
+  console.log(inStockNames);
+  const totalPrice = products.reduce((sum, product) => sum + product.price, 0);
+  console.log(`Total price: ${totalPrice}`);
+  const book = products.find((product) => product.name === "Book");
+  console.log(book);
+}
