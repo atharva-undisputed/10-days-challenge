@@ -83,3 +83,19 @@ console.log(student);
   console.log(trimmed.includes("Script"));
   console.log(trimmed.slice(0, 5));
 }
+
+// task 6
+
+{
+  const sentence = "I love learning JavaScript";
+  const words = sentence.split(" ");
+  console.log(`Words: ${words.length}`);
+  const word = "hello";
+  const reversedA = word.split("").reverse().join("");
+  console.log(reversedA);
+  let reversedB = "";
+  for (let i = word.length - 1; i >= 0; i--) {
+    reversedB += word[i];
+  }
+  console.log(reversedB);
+}
