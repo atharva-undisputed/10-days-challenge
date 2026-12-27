@@ -99,3 +99,17 @@ console.log(student);
   }
   console.log(reversedB);
 }
+
+
+// task 7
+
+{
+  function isPalindrome(text) {
+    const cleaned = text.toLowerCase();
+    const reversed = cleaned.split("").reverse().join("");
+    return cleaned === reversed;
+  }
+  console.log(isPalindrome("madam"));
+  console.log(isPalindrome("hello"));
+  console.log(isPalindrome("Madam"));
+}
