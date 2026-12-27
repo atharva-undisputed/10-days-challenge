@@ -67,3 +67,19 @@ console.log(student);
   const book = products.find((product) => product.name === "Book");
   console.log(book);
 }
+
+
+// task 5
+
+
+{
+  const text = " Hello JavaScript ";
+  const trimmed = text.trim();
+
+  console.log(trimmed);
+  console.log(trimmed.toUpperCase());
+  console.log(trimmed.length);
+  console.log(trimmed.replace("JavaScript", "World"));
+  console.log(trimmed.includes("Script"));
+  console.log(trimmed.slice(0, 5));
+}
