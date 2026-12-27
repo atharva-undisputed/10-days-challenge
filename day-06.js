@@ -113,3 +113,16 @@ console.log(student);
   console.log(isPalindrome("hello"));
   console.log(isPalindrome("Madam"));
 }
+
+
+// task 8
+
+{
+  const sentence = "learning js is fun";
+  const capitalized = sentence
+    .split(" ")
+    .map((word) => word[0].toUpperCase() + word.slice(1))
+    .join(" ");
+
+  console.log(capitalized);
+}
