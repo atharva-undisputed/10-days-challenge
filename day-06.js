@@ -13,3 +13,22 @@ console.log(student["course"]);
 delete student.course;
 student.city="Pune";
 console.log(student);
+
+
+// task 2
+
+{
+  const marks = { html: 80, css: 75, js: 90 };
+  let total = 0;
+  let count = 0;
+
+  for (const subject in marks) {
+    console.log(`${subject}: ${marks[subject]}`);
+    total += marks[subject];
+    count++;
+  }
+
+  const average = total / count;
+  console.log(`Total: ${total}`);
+  console.log(`Average: ${average.toFixed(2)}`);
+}
