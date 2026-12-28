@@ -60,3 +60,14 @@ name.value = 'Aman';
 console.log(name.value);
 console.log(skillsListItems.length);
 console.log(skillsListItems[skillsListItems.length - 1].textContent);
+
+
+// bonus
+
+
+document.querySelectorAll("#skills li").forEach((item) => {
+  item.classList.add("highlight");
+});
+document.title = "Day 7 - DOM Practice";
+const link = document.querySelector("#link");
+link.removeAttribute("href");
