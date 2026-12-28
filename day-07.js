@@ -25,3 +25,11 @@ let box = document.getElementById('box');
 box.innerHTML = '<b>Bold</b> text inside the box';
 console.log(box.innerHTML);
 console.log(box.textContent);
+
+
+// task 5
+
+box.classList.add('highlight');
+console.log(box.classList.contains('highlight'));
+let secondSkill = document.querySelectorAll('#skills li');
+secondSkill[1].classList.add('highlight');
