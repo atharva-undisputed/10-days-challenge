@@ -33,3 +33,12 @@ box.classList.add('highlight');
 console.log(box.classList.contains('highlight'));
 let secondSkill = document.querySelectorAll('#skills li');
 secondSkill[1].classList.add('highlight');
+
+
+// task 6
+
+let mdnLink = document.getElementById('link');
+mdnLink.textContent = 'Open MDN Docs';
+mdnLink.href = 'https://developer.mozilla.org';
+mdnLink.target = '_blank';
+console.log(mdnLink.href);
