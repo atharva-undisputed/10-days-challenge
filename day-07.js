@@ -50,3 +50,13 @@ let skillsListItems = document.querySelectorAll('#skills li');
 skillsListItems.forEach((item,index)=>{
   item.textContent=`${index + 1}. ${item.textContent}`;
 });
+
+
+// task 8
+
+
+let name = document.getElementById('nameInput');
+name.value = 'Aman';
+console.log(name.value);
+console.log(skillsListItems.length);
+console.log(skillsListItems[skillsListItems.length - 1].textContent);
