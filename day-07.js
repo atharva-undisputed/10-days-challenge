@@ -17,3 +17,11 @@ allpara.forEach(paragraph => {
   paragraph.style.fontWeight = 'bold';
   paragraph.style.fontStyle = 'italic';
 });
+
+
+// task 4
+
+let box = document.getElementById('box');
+box.innerHTML = '<b>Bold</b> text inside the box';
+console.log(box.innerHTML);
+console.log(box.textContent);
