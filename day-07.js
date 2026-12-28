@@ -42,3 +42,11 @@ mdnLink.textContent = 'Open MDN Docs';
 mdnLink.href = 'https://developer.mozilla.org';
 mdnLink.target = '_blank';
 console.log(mdnLink.href);
+
+// task 7
+
+
+let skillsListItems = document.querySelectorAll('#skills li');
+skillsListItems.forEach((item,index)=>{
+  item.textContent=`${index + 1}. ${item.textContent}`;
+});
