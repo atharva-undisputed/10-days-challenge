@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 7 - DOM Basics</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; line-height: 1.6; }
+    #box { border: 2px dashed #888; padding: 12px; margin: 12px 0; }
+    .highlight { background: yellow; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <h1 id="title">Welcome</h1>
+  <p class="info">This is paragraph one.</p>
+  <p class="info">This is paragraph two.</p>
+  <div id="box">I am a box.</div>
+  <ul id="skills">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+  <a id="link" href="#">Some link</a>
+  <br><br>
+  <input id="nameInput" type="text" placeholder="Your name">
+  <!-- Your JavaScript goes in script.js. The script is at the END of the body,
+       so all the elements above already exist when the script runs. -->
+  <script src="script.js"></script>
+</body>
+</html>
